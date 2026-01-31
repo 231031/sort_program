@@ -2,7 +2,7 @@
 
 ## Prerequisites
 
-- **Node.js** (v18.0.0 or higher recommended)
+- **Node.js** (require node version: 18.14.0 || 20.0.0 || 22.0.0 || >=24.0.0)
 - **npm**
 
 ---
